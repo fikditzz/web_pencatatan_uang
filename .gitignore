@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.env
+backend/config/koneksi.local.php
